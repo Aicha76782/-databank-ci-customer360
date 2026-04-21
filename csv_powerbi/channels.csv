@@ -1,0 +1,8 @@
+﻿channel_id,channel_name,channel_group,description
+CH01,Branch,Physical,In-branch assisted transaction or service
+CH02,ATM,Physical,Cash withdrawal or balance inquiry
+CH03,Mobile App,Digital,Mobile application activity
+CH04,Internet Banking,Digital,Web self-service activity
+CH05,Contact Center,Service,Phone or chat support
+CH06,Agent / Mobile Money,Partner,External agent or wallet linked flow
+CH07,POS / Merchant,Payment,Card-present merchant transaction

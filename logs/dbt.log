@@ -1,0 +1,41 @@
+[0m14:23:06.953254 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000017D145DCBF0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000017D13C47DD0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000017D145DC0B0>]}
+
+
+============================== 14:23:06.962897 | 2b0b284c-1d63-49a3-b95a-f00ddf9fc2a2 ==============================
+[0m14:23:06.962897 [info ] [MainThread]: Running with dbt=1.11.8
+[0m14:23:06.964911 [debug] [MainThread]: running dbt with arguments {'version_check': 'True', 'no_print': 'None', 'static_parser': 'True', 'target_path': 'None', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'printer_width': '80', 'write_json': 'True', 'introspect': 'True', 'log_cache_events': 'False', 'empty': 'None', 'cache_selected_only': 'False', 'log_format': 'default', 'debug': 'False', 'fail_fast': 'False', 'profiles_dir': 'C:\\Users\\yankine\\.dbt', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'partial_parse': 'True', 'invocation_command': 'dbt init databank_ci', 'indirect_selection': 'eager', 'use_colors': 'True', 'use_experimental_parser': 'False', 'log_path': 'logs'}
+[0m14:23:07.068182 [info ] [MainThread]: Creating dbt configuration folder at C:\Users\yankine\.dbt
+[0m14:23:07.074162 [debug] [MainThread]: Starter project path: C:\Users\yankine\AppData\Local\Programs\Python\Python312\Lib\site-packages\dbt\include\starter_project
+[0m14:23:07.135716 [info ] [MainThread]: 
+Your new dbt project "databank_ci" was created!
+
+For more information on how to configure the profiles.yml file,
+please consult the dbt documentation here:
+
+  https://docs.getdbt.com/docs/configure-your-profile
+
+One more thing:
+
+Need help? Don't hesitate to reach out to us via GitHub issues or on Slack:
+
+  https://community.getdbt.com/
+
+Happy modeling!
+
+[0m14:23:07.137721 [info ] [MainThread]: Setting up your profile.
+[0m14:23:46.862878 [info ] [MainThread]: Profile databank_ci written to C:\Users\yankine\.dbt\profiles.yml using target's sample configuration. Once updated, you'll be able to start developing with dbt.
+[0m14:23:46.866003 [debug] [MainThread]: Command `dbt init` succeeded at 14:23:46.864993 after 40.41 seconds
+[0m14:23:46.866003 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000017D143BA7E0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000017D143B9490>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000017D1432E480>]}
+[0m14:23:46.867520 [debug] [MainThread]: Flushing usage events
+[0m14:23:49.448120 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m14:25:33.916316 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000026348D44980>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000026348D44A10>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000026348D44AA0>]}
+
+
+============================== 14:25:33.927866 | 240b03b7-652f-46c4-a6bc-98a547c3d60c ==============================
+[0m14:25:33.927866 [info ] [MainThread]: Running with dbt=1.11.8
+[0m14:25:33.930380 [debug] [MainThread]: running dbt with arguments {'version_check': 'True', 'no_print': 'None', 'static_parser': 'True', 'target_path': 'None', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'printer_width': '80', 'write_json': 'True', 'empty': 'None', 'log_cache_events': 'False', 'introspect': 'True', 'cache_selected_only': 'False', 'fail_fast': 'False', 'debug': 'False', 'log_format': 'default', 'profiles_dir': 'C:\\Users\\yankine\\.dbt', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'partial_parse': 'True', 'invocation_command': 'dbt init databank_ci', 'indirect_selection': 'eager', 'use_colors': 'True', 'use_experimental_parser': 'False', 'log_path': 'logs'}
+[0m14:25:33.980432 [info ] [MainThread]: A project called databank_ci already exists here.
+[0m14:25:33.983749 [debug] [MainThread]: Command `dbt init` succeeded at 14:25:33.982449 after 0.53 seconds
+[0m14:25:33.984752 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000263455C0E90>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000026349251700>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000026348FC0530>]}
+[0m14:25:33.985765 [debug] [MainThread]: Flushing usage events
+[0m14:25:35.998630 [debug] [MainThread]: An error was encountered while trying to flush usage events

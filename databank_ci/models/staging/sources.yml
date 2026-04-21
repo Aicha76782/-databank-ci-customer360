@@ -1,0 +1,23 @@
+version: 2
+
+sources:
+  - name: databank_ci
+    database: databank_ci
+    schema: main
+    tables:
+      - name: customers
+      - name: accounts
+      - name: transactions
+      - name: loans
+      - name: cards
+      - name: complaints
+      - name: offers
+      - name: interactions
+      - name: branches
+      - name: channels
+      - name: customer_scores
+      - name: monthly_balances
+      - name: nps_survey
+      - name: rfm_segments
+      - name: churn_predictions
+      - name: credit_scoring

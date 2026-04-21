@@ -1,0 +1,9 @@
+﻿branch_id,branch_name,city,district,branch_type
+BR001,Plateau Main Branch,Abidjan,Plateau,Flagship
+BR002,Cocody Branch,Abidjan,Cocody,Urban
+BR003,Yopougon Branch,Abidjan,Yopougon,Urban
+BR004,Treichville Branch,Abidjan,Treichville,Urban
+BR005,Bouake Branch,Bouake,Commerce,Regional
+BR006,San Pedro Branch,San Pedro,Lac,Regional
+BR007,Korhogo Branch,Korhogo,Soba,Regional
+BR008,Yamoussoukro Branch,Yamoussoukro,Habitat,Regional
