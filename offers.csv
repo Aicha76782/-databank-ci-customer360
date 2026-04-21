@@ -1,0 +1,131 @@
+﻿offer_id,customer_id,offer_date,offer_type,channel,accepted_flag,product_target,expected_value_xof
+OF00001,C0002,2025-11-23,Personal loan,SMS,True,Travel Card,139932
+OF00002,C0003,2025-09-08,Travel card,Branch,True,Travel Card,124327
+OF00003,C0005,2025-05-27,Digital activation,Mobile App,False,Visa Gold,185672
+OF00004,C0006,2025-11-11,Digital activation,SMS,False,Personal Loan,55661
+OF00005,C0007,2025-10-11,Personal loan,Contact Center,True,Personal Loan,89116
+OF00006,C0007,2024-12-25,Savings product,Contact Center,False,Travel Card,180931
+OF00007,C0008,2025-11-21,Personal loan,Mobile App,False,Travel Card,84713
+OF00008,C0008,2025-09-28,Personal loan,Contact Center,True,Personal Loan,131941
+OF00009,C0010,2025-05-25,Savings product,Branch,True,Savings Plus,99053
+OF00010,C0011,2024-08-16,Savings product,Contact Center,False,Visa Gold,138590
+OF00011,C0011,2025-07-16,Personal loan,Mobile App,False,Travel Card,197849
+OF00012,C0012,2024-12-15,Savings product,Mobile App,False,Travel Card,129649
+OF00013,C0013,2025-05-26,Personal loan,Branch,False,Visa Gold,9087
+OF00014,C0013,2025-10-22,Card upgrade,Branch,True,Savings Plus,133022
+OF00015,C0014,2025-07-17,Personal loan,Contact Center,False,Term Deposit,180242
+OF00016,C0014,2025-10-17,Savings product,SMS,True,Personal Loan,28943
+OF00017,C0015,2025-10-19,Travel card,Mobile App,False,Savings Plus,203341
+OF00018,C0019,2025-12-02,Travel card,Contact Center,False,Savings Plus,239704
+OF00019,C0019,2025-09-04,Card upgrade,Mobile App,False,Savings Plus,177463
+OF00020,C0020,2025-11-30,Savings product,Branch,True,Visa Gold,215237
+OF00021,C0020,2025-09-30,Card upgrade,Contact Center,False,Term Deposit,37575
+OF00022,C0021,2025-06-20,Savings product,Contact Center,False,Travel Card,36788
+OF00023,C0021,2025-02-09,Savings product,Contact Center,False,Visa Gold,74362
+OF00024,C0023,2025-01-27,Personal loan,Branch,False,Visa Gold,21177
+OF00025,C0027,2025-04-16,Savings product,Mobile App,False,Personal Loan,19703
+OF00026,C0029,2024-05-24,Travel card,SMS,False,Personal Loan,239293
+OF00027,C0029,2024-08-26,Travel card,Mobile App,False,Visa Gold,131123
+OF00028,C0030,2025-12-06,Savings product,SMS,False,Term Deposit,116871
+OF00029,C0034,2025-11-21,Travel card,Contact Center,False,Visa Gold,60706
+OF00030,C0034,2025-11-29,Personal loan,Contact Center,False,Term Deposit,201367
+OF00031,C0037,2024-07-16,Travel card,SMS,False,Term Deposit,197347
+OF00032,C0037,2025-10-19,Travel card,Branch,False,Visa Gold,71920
+OF00033,C0038,2025-11-05,Travel card,SMS,False,Savings Plus,151197
+OF00034,C0038,2025-05-23,Personal loan,Mobile App,True,Term Deposit,66022
+OF00035,C0039,2025-07-01,Digital activation,Mobile App,False,Travel Card,122957
+OF00036,C0042,2025-05-23,Card upgrade,Mobile App,True,Term Deposit,128904
+OF00037,C0045,2024-09-12,Travel card,Branch,False,Visa Gold,106500
+OF00038,C0046,2025-10-31,Digital activation,Mobile App,False,Term Deposit,147018
+OF00039,C0048,2025-07-12,Card upgrade,Mobile App,False,Term Deposit,17688
+OF00040,C0048,2025-04-02,Personal loan,SMS,True,Savings Plus,22066
+OF00041,C0049,2025-08-01,Travel card,SMS,False,Term Deposit,72816
+OF00042,C0049,2025-04-25,Card upgrade,Contact Center,True,Visa Gold,150218
+OF00043,C0050,2025-08-19,Personal loan,Branch,False,Personal Loan,19060
+OF00044,C0050,2025-12-08,Card upgrade,Contact Center,False,Visa Gold,73629
+OF00045,C0052,2025-09-03,Digital activation,Contact Center,True,Visa Gold,79404
+OF00046,C0054,2025-09-14,Digital activation,Contact Center,False,Visa Gold,110509
+OF00047,C0054,2025-07-20,Travel card,Mobile App,False,Personal Loan,149897
+OF00048,C0056,2025-05-25,Card upgrade,Branch,False,Personal Loan,247854
+OF00049,C0059,2025-09-04,Travel card,Mobile App,False,Travel Card,174042
+OF00050,C0060,2025-08-30,Digital activation,Mobile App,False,Personal Loan,17426
+OF00051,C0061,2025-09-06,Travel card,Mobile App,False,Travel Card,189116
+OF00052,C0062,2025-07-19,Travel card,Branch,False,Travel Card,218823
+OF00053,C0062,2025-09-11,Travel card,Branch,False,Travel Card,32758
+OF00054,C0063,2025-09-12,Digital activation,Branch,False,Savings Plus,169718
+OF00055,C0064,2025-10-08,Card upgrade,SMS,False,Personal Loan,215296
+OF00056,C0064,2025-06-17,Digital activation,SMS,False,Travel Card,152260
+OF00057,C0066,2024-10-05,Digital activation,Branch,False,Term Deposit,247480
+OF00058,C0067,2025-12-01,Travel card,Branch,True,Visa Gold,112235
+OF00059,C0067,2025-04-11,Personal loan,Branch,False,Visa Gold,21486
+OF00060,C0068,2025-09-06,Personal loan,Branch,True,Visa Gold,30963
+OF00061,C0068,2025-01-21,Digital activation,Mobile App,False,Travel Card,132562
+OF00062,C0070,2025-12-05,Personal loan,Branch,True,Term Deposit,30195
+OF00063,C0070,2025-12-28,Digital activation,Mobile App,False,Term Deposit,243565
+OF00064,C0072,2024-12-10,Savings product,Branch,False,Personal Loan,65670
+OF00065,C0072,2024-11-15,Card upgrade,Branch,True,Personal Loan,38924
+OF00066,C0074,2024-09-19,Personal loan,Mobile App,False,Savings Plus,22694
+OF00067,C0074,2025-12-07,Digital activation,Contact Center,False,Visa Gold,17866
+OF00068,C0076,2025-03-17,Personal loan,Branch,False,Savings Plus,210232
+OF00069,C0076,2025-06-20,Digital activation,Mobile App,False,Savings Plus,15398
+OF00070,C0077,2025-12-28,Travel card,Branch,True,Visa Gold,210379
+OF00071,C0077,2025-08-30,Travel card,SMS,False,Visa Gold,118565
+OF00072,C0078,2024-10-11,Card upgrade,SMS,True,Savings Plus,197501
+OF00073,C0079,2025-06-27,Digital activation,SMS,False,Travel Card,155191
+OF00074,C0082,2025-09-03,Personal loan,SMS,True,Travel Card,112721
+OF00075,C0082,2024-12-18,Savings product,Contact Center,False,Term Deposit,75189
+OF00076,C0083,2025-12-30,Travel card,Mobile App,False,Visa Gold,196476
+OF00077,C0085,2025-03-19,Savings product,Branch,False,Travel Card,33813
+OF00078,C0085,2024-12-02,Personal loan,Branch,False,Savings Plus,226270
+OF00079,C0088,2025-08-26,Savings product,Branch,False,Term Deposit,19899
+OF00080,C0089,2025-09-07,Savings product,Contact Center,False,Term Deposit,208821
+OF00081,C0089,2025-04-04,Travel card,Contact Center,False,Savings Plus,126141
+OF00082,C0091,2025-09-28,Card upgrade,SMS,True,Personal Loan,88272
+OF00083,C0093,2025-02-08,Travel card,Branch,False,Personal Loan,75300
+OF00084,C0093,2024-05-13,Card upgrade,SMS,False,Term Deposit,43641
+OF00085,C0094,2025-10-17,Digital activation,Branch,True,Visa Gold,171005
+OF00086,C0094,2025-04-09,Digital activation,Mobile App,False,Personal Loan,143783
+OF00087,C0095,2025-06-19,Travel card,SMS,False,Visa Gold,59653
+OF00088,C0096,2024-06-06,Digital activation,Mobile App,False,Term Deposit,178225
+OF00089,C0098,2025-05-01,Card upgrade,Mobile App,False,Savings Plus,172807
+OF00090,C0098,2025-03-18,Personal loan,Contact Center,True,Travel Card,32886
+OF00091,C0100,2025-09-02,Savings product,Mobile App,False,Personal Loan,5920
+OF00092,C0101,2024-12-17,Travel card,Branch,False,Visa Gold,226525
+OF00093,C0101,2025-11-06,Digital activation,Mobile App,False,Visa Gold,143922
+OF00094,C0102,2025-03-28,Travel card,Branch,True,Personal Loan,241244
+OF00095,C0102,2025-05-21,Card upgrade,Mobile App,False,Savings Plus,247809
+OF00096,C0103,2025-08-23,Personal loan,SMS,False,Travel Card,5875
+OF00097,C0103,2025-06-11,Card upgrade,Mobile App,True,Term Deposit,158383
+OF00098,C0106,2024-07-26,Personal loan,Branch,False,Term Deposit,164998
+OF00099,C0106,2025-06-23,Personal loan,Mobile App,False,Savings Plus,83331
+OF00100,C0107,2025-08-09,Travel card,Mobile App,False,Travel Card,48419
+OF00101,C0107,2025-04-14,Travel card,SMS,True,Personal Loan,246724
+OF00102,C0108,2024-09-01,Card upgrade,Branch,False,Term Deposit,33229
+OF00103,C0110,2025-05-03,Travel card,Mobile App,False,Travel Card,96455
+OF00104,C0110,2024-10-31,Card upgrade,SMS,False,Visa Gold,142810
+OF00105,C0111,2025-11-13,Savings product,SMS,False,Visa Gold,97945
+OF00106,C0112,2025-08-10,Card upgrade,Mobile App,True,Visa Gold,45159
+OF00107,C0112,2025-07-07,Card upgrade,SMS,False,Visa Gold,98636
+OF00108,C0113,2024-12-18,Digital activation,Contact Center,True,Visa Gold,45539
+OF00109,C0113,2025-09-11,Savings product,Mobile App,False,Visa Gold,15038
+OF00110,C0114,2025-11-12,Savings product,Mobile App,False,Personal Loan,156746
+OF00111,C0115,2024-12-10,Card upgrade,Contact Center,True,Term Deposit,5303
+OF00112,C0115,2025-01-02,Travel card,Branch,True,Personal Loan,17371
+OF00113,C0117,2025-07-25,Personal loan,Branch,False,Visa Gold,117954
+OF00114,C0118,2024-07-17,Digital activation,SMS,False,Savings Plus,18426
+OF00115,C0120,2025-08-07,Savings product,Branch,False,Travel Card,45488
+OF00116,C0120,2025-04-25,Travel card,Contact Center,False,Term Deposit,186276
+OF00117,C0122,2025-10-30,Travel card,Branch,False,Term Deposit,52410
+OF00118,C0122,2025-09-04,Personal loan,Contact Center,False,Personal Loan,246372
+OF00119,C0124,2025-03-17,Digital activation,Mobile App,True,Visa Gold,144558
+OF00120,C0125,2025-08-18,Savings product,SMS,True,Term Deposit,48645
+OF00121,C0126,2025-03-26,Savings product,Mobile App,True,Savings Plus,223179
+OF00122,C0126,2024-07-30,Card upgrade,Contact Center,False,Travel Card,63107
+OF00123,C0128,2025-12-31,Savings product,Contact Center,False,Visa Gold,191132
+OF00124,C0132,2024-11-30,Digital activation,Mobile App,False,Term Deposit,166607
+OF00125,C0134,2025-11-24,Digital activation,Branch,False,Visa Gold,119315
+OF00126,C0134,2025-01-13,Card upgrade,SMS,False,Savings Plus,125705
+OF00127,C0135,2025-01-04,Savings product,Contact Center,True,Travel Card,96086
+OF00128,C0136,2025-08-14,Card upgrade,Contact Center,False,Travel Card,239213
+OF00129,C0137,2025-02-22,Digital activation,Contact Center,False,Visa Gold,105142
+OF00130,C0140,2025-04-08,Digital activation,SMS,True,Travel Card,40050

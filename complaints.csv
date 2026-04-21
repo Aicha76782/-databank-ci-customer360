@@ -1,0 +1,43 @@
+﻿complaint_id,customer_id,opened_date,closed_date,category,severity,status,root_cause,compensation_xof,free_text
+CP00001,C0001,2025-05-07,2025-05-15,ATM issue,Low,Closed,System issue,0,Customer reported atm issue affecting recent banking experience.
+CP00002,C0002,2025-10-02,2025-10-15,Transfer delay,Medium,Closed,System issue,0,Customer reported transfer delay affecting recent banking experience.
+CP00003,C0007,2024-10-21,2024-10-24,Mobile app issue,Medium,Closed,Process delay,0,Customer reported mobile app issue affecting recent banking experience.
+CP00004,C0008,2025-09-18,2025-09-26,Transfer delay,High,Closed,Staff handling,5000,Customer reported transfer delay affecting recent banking experience.
+CP00005,C0015,2025-08-15,2025-08-25,Mobile app issue,High,Closed,System issue,0,Customer reported mobile app issue affecting recent banking experience.
+CP00006,C0016,2025-12-19,,Transaction failure,Low,Open,Customer education,0,Customer reported transaction failure affecting recent banking experience.
+CP00007,C0017,2025-04-12,2025-04-26,Fee complaint,Low,Closed,System issue,10000,Customer reported fee complaint affecting recent banking experience.
+CP00008,C0021,2024-11-05,2024-11-09,Card dispute,Medium,Closed,System issue,10000,Customer reported card dispute affecting recent banking experience.
+CP00009,C0025,2025-11-20,2025-11-27,Mobile app issue,Medium,Closed,Third-party issue,5000,Customer reported mobile app issue affecting recent banking experience.
+CP00010,C0027,2025-07-12,2025-07-26,Transaction failure,Medium,Closed,System issue,0,Customer reported transaction failure affecting recent banking experience.
+CP00011,C0032,2025-12-31,2026-01-03,Service quality,Low,Closed,System issue,10000,Customer reported service quality affecting recent banking experience.
+CP00012,C0034,2025-10-28,2025-11-12,Transfer delay,Medium,Closed,Third-party issue,0,Customer reported transfer delay affecting recent banking experience.
+CP00013,C0036,2025-07-12,2025-07-22,Transfer delay,Low,Closed,Process delay,25000,Customer reported transfer delay affecting recent banking experience.
+CP00014,C0037,2025-05-05,2025-05-09,Service quality,Low,Closed,Customer education,25000,Customer reported service quality affecting recent banking experience.
+CP00015,C0039,2025-05-14,2025-06-01,Fee complaint,High,Closed,System issue,0,Customer reported fee complaint affecting recent banking experience.
+CP00016,C0042,2025-05-04,2025-05-16,Transfer delay,Medium,Closed,Staff handling,5000,Customer reported transfer delay affecting recent banking experience.
+CP00017,C0044,2025-02-13,2025-03-01,Service quality,Medium,Closed,Third-party issue,10000,Customer reported service quality affecting recent banking experience.
+CP00018,C0046,2025-09-20,2025-09-29,Mobile app issue,Medium,Closed,Customer education,0,Customer reported mobile app issue affecting recent banking experience.
+CP00019,C0052,2025-09-25,2025-10-07,Service quality,Low,Closed,Process delay,5000,Customer reported service quality affecting recent banking experience.
+CP00020,C0061,2024-11-27,2024-12-07,Transfer delay,Medium,Closed,System issue,0,Customer reported transfer delay affecting recent banking experience.
+CP00021,C0063,2025-10-12,,Service quality,Medium,Open,Process delay,10000,Customer reported service quality affecting recent banking experience.
+CP00022,C0067,2025-07-07,2025-07-16,Card dispute,Medium,Closed,Process delay,0,Customer reported card dispute affecting recent banking experience.
+CP00023,C0069,2025-06-21,2025-07-06,Card dispute,Medium,Closed,System issue,0,Customer reported card dispute affecting recent banking experience.
+CP00024,C0070,2025-12-12,,ATM issue,Low,Open,Staff handling,5000,Customer reported atm issue affecting recent banking experience.
+CP00025,C0072,2024-11-30,2024-12-11,Mobile app issue,Low,Closed,Staff handling,25000,Customer reported mobile app issue affecting recent banking experience.
+CP00026,C0074,2025-02-13,2025-03-03,Service quality,Low,Closed,Process delay,10000,Customer reported service quality affecting recent banking experience.
+CP00027,C0080,2025-11-06,2025-11-15,Transaction failure,Medium,Closed,Customer education,0,Customer reported transaction failure affecting recent banking experience.
+CP00028,C0082,2025-02-13,2025-02-20,Service quality,Low,Closed,Staff handling,5000,Customer reported service quality affecting recent banking experience.
+CP00029,C0087,2025-10-25,2025-11-12,Card dispute,Low,Closed,Customer education,0,Customer reported card dispute affecting recent banking experience.
+CP00030,C0091,2024-08-06,,ATM issue,High,Open,Process delay,0,Customer reported atm issue affecting recent banking experience.
+CP00031,C0092,2024-10-26,2024-11-03,Transfer delay,Low,Closed,System issue,5000,Customer reported transfer delay affecting recent banking experience.
+CP00032,C0098,2025-01-11,2025-01-12,Fee complaint,Medium,Closed,Third-party issue,0,Customer reported fee complaint affecting recent banking experience.
+CP00033,C0101,2025-09-17,2025-10-01,Transaction failure,Medium,Closed,Process delay,0,Customer reported transaction failure affecting recent banking experience.
+CP00034,C0109,2024-10-10,,Card dispute,Medium,Open,System issue,5000,Customer reported card dispute affecting recent banking experience.
+CP00035,C0111,2025-11-20,2025-12-04,Card dispute,Medium,Closed,Customer education,0,Customer reported card dispute affecting recent banking experience.
+CP00036,C0112,2025-08-12,2025-08-13,Fee complaint,Low,Closed,Customer education,5000,Customer reported fee complaint affecting recent banking experience.
+CP00037,C0115,2025-07-05,2025-07-16,Service quality,Low,Closed,Process delay,0,Customer reported service quality affecting recent banking experience.
+CP00038,C0121,2025-08-23,2025-09-04,Fee complaint,High,Closed,Staff handling,5000,Customer reported fee complaint affecting recent banking experience.
+CP00039,C0124,2025-12-16,2025-12-27,ATM issue,Medium,Closed,System issue,0,Customer reported atm issue affecting recent banking experience.
+CP00040,C0135,2025-03-25,,Fee complaint,Medium,Open,Process delay,25000,Customer reported fee complaint affecting recent banking experience.
+CP00041,C0136,2025-10-26,,Transaction failure,Medium,Open,System issue,0,Customer reported transaction failure affecting recent banking experience.
+CP00042,C0140,2025-05-29,2025-06-08,Service quality,Medium,Closed,System issue,5000,Customer reported service quality affecting recent banking experience.
